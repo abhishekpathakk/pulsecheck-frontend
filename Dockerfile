@@ -17,4 +17,4 @@ COPY --from=build /app/dist /usr/share/nginx/html
 # Numeric, so that Kubernetes can verify runAsNonRoot.
 USER 101
 EXPOSE 8080
-HEALTHCHECK --interval=30s --timeout=3s CMD wget -qO /dev/null http://127.0.0.1:8080/healthz || exit 1
+HEALTHCHECK --interval=30s --timeout=3s CMD ["wget", "-qO", "/dev/null", "http://127.0.0.1:8080/healthz"]
