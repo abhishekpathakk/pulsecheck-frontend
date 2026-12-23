@@ -37,6 +37,7 @@ All data access goes through `src/data/api.ts`. In development, Vite forwards `/
 | Running container scan | OWASP ZAP baseline | A required security header is missing |
 | SBOM | Syft | |
 | Publish (main only) | Amazon ECR, Cosign | |
+| Deploy (main only) | Commits the image digest to `pulsecheck-argocd` | |
 
 The first five scans run in parallel. The image is built only after they pass, and the exact image that was scanned is the one pushed. GitHub signs in to AWS through OIDC, so no AWS keys are stored.
 
