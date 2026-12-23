@@ -42,7 +42,7 @@ export function CheckForm({ watched, onWatch }: Props) {
 
   return (
     <section className="check" aria-labelledby="check-title">
-      <h1 id="check-title">Is your website up?</h1>
+      <h1 id="check-title">PulseCheck by Abhishek</h1>
       <form onSubmit={submit} noValidate>
         <label htmlFor="url">Website address</label>
         <div className="field">
