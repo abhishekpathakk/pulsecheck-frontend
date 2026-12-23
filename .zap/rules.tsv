@@ -1,0 +1,4 @@
+10020	FAIL	(Anti-clickjacking header)
+10021	FAIL	(X-Content-Type-Options header)
+10038	FAIL	(Content Security Policy header)
+10036	FAIL	(Server version leak)
